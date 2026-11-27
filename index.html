@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ALL MIGHT — Every song. Full strength.</title>
+  <meta name="description" content="ALL MIGHT plays your music exactly as it was mastered — lossless, gapless and instant. No compression. No ads. Nothing held back.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================
+       1. FLOATING PILL NAVIGATION
+       ========================================== -->
+  <header class="nav-pill-wrapper">
+    <nav class="nav-pill" aria-label="Main Navigation">
+      <a href="#" class="nav-brand">
+        <span class="brand-star-icon">✦</span>
+        <span>ALL MIGHT</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#player">Player</a></li>
+        <li><a href="#sound">Sound</a></li>
+        <li><a href="#artists">Artists</a></li>
+        <li><a href="#library">Library</a></li>
+        <li><a href="#download">Download</a></li>
+      </ul>
+
+      <a href="#download" class="nav-cta-btn">
+        <span>Start listening</span>
+      </a>
+    </nav>
+  </header>
+
+  <!-- Floating Corner Star Mark (from bottom-right of video) -->
+  <div class="floating-corner-star" id="floatingCornerStar" title="Scroll to Top">
+    <span>✦</span>
+  </div>
+
+  <main>
+    <!-- ==========================================
+         2. HERO SECTION (PURPLE GRADIENT CARD)
+         ========================================== -->
+    <section class="hero-wrapper" id="player">
+      <div class="hero-purple-card">
+        <div class="hero-grid">
+          <!-- Left: Hero Copy -->
+          <div class="hero-text-col">
+            <div class="hero-eyebrow">MUSIC PLAYER • v4.0</div>
+
+            <h1 class="hero-headline">
+              Every song.<br>
+              Full<br>
+              strength.
+            </h1>
+
+            <p class="hero-subhead">
+              ALL MIGHT plays your music exactly as it was mastered — lossless, gapless and instant. No compression. No ads. Nothing held back.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#download" class="btn-hero-white">Start listening</a>
+              <a href="#sound" class="btn-hero-outline">Hear the difference</a>
+            </div>
+
+            <div class="hero-rating">
+              <span class="star">★</span>
+              <span><strong>4.9</strong> • Loved by 2.3M listeners in 140 countries</span>
+            </div>
+          </div>
+
+          <!-- Right: Interactive Player Deck (Exact Video Match) -->
+          <div class="hero-player-deck" id="playerDeck">
+            <!-- Top Status Row -->
+            <div class="player-status-row">
+              <span id="playerStateText">PAUSED</span>
+              <span id="trackCounterText">Track 1 / 8</span>
+            </div>
+
+            <!-- Waveform Soundbars Box -->
+            <div class="player-waveform-box" id="waveformContainer">
+              <!-- Dynamically populated soundbars in JS -->
+            </div>
+
+            <!-- Track Info -->
+            <div class="player-meta">
+              <div class="player-title" id="currentTrackTitle">Plus Ultra</div>
+              <div class="player-artist" id="currentTrackArtist">Hollow Signal</div>
+            </div>
+
+            <!-- Scrubber Slider -->
+            <div class="player-scrubber-wrap">
+              <div class="scrubber-slider" id="scrubberSlider">
+                <div class="scrubber-fill-bar" id="scrubberFillBar">
+                  <div class="scrubber-thumb"></div>
+                </div>
+              </div>
+              <div class="scrubber-times">
+                <span id="timeElapsed">0:00</span>
+                <span id="timeDuration">3:42</span>
+              </div>
+            </div>
+
+            <!-- Playback Controls -->
+            <div class="player-transport">
+              <button class="btn-transport-skip" id="btnPrevTrack" aria-label="Previous Track">
+                <span>|◀◀</span>
+              </button>
+              <button class="btn-transport-play" id="btnPlayPause" aria-label="Play / Pause">
+                <span id="playPauseIcon">▶</span>
+              </button>
+              <button class="btn-transport-skip" id="btnNextTrack" aria-label="Next Track">
+                <span>▶▶|</span>
+              </button>
+            </div>
+
+            <!-- Scrollable Tracklist Box -->
+            <div class="player-tracklist" id="tracklistContainer">
+              <div class="track-item active" data-index="0">
+                <span class="track-item-title">1. Plus Ultra</span>
+                <span class="track-item-artist">Hollow Signal</span>
+              </div>
+              <div class="track-item" data-index="1">
+                <span class="track-item-title">2. Late Night Drive</span>
+                <span class="track-item-artist">Neon Ward</span>
+              </div>
+              <div class="track-item" data-index="2">
+                <span class="track-item-title">3. Blue Room</span>
+                <span class="track-item-artist">Blue Room Trio</span>
+              </div>
+              <div class="track-item" data-index="3">
+                <span class="track-item-title">4. Max Output</span>
+                <span class="track-item-artist">Kinetic</span>
+              </div>
+              <div class="track-item" data-index="4">
+                <span class="track-item-title">5. Tokyo Nightfall</span>
+                <span class="track-item-artist">Shibuya Sound</span>
+              </div>
+              <div class="track-item" data-index="5">
+                <span class="track-item-title">6. Sunday Soul</span>
+                <span class="track-item-artist">The Groove</span>
+              </div>
+              <div class="track-item" data-index="6">
+                <span class="track-item-title">7. Deep Focus</span>
+                <span class="track-item-artist">Nordic Wave</span>
+              </div>
+              <div class="track-item" data-index="7">
+                <span class="track-item-title">8. Horizon</span>
+                <span class="track-item-artist">Solaris</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         3. KINETIC HEADLINE + HORIZONTAL CARDS SHOWCASE
+         ========================================== -->
+    <section class="horizontal-showcase-section" id="sound">
+      <!-- Giant Background Watermark -->
+      <div class="kinetic-bg-wrap">
+        <div class="kinetic-giant-text">TURN IT UP</div>
+      </div>
+
+      <!-- Horizontal Cards Scroll Track -->
+      <div class="cards-scroll-track-wrapper">
+        <div class="cards-scroll-container" id="cardsScrollContainer">
+          <!-- Card 1: Playback -->
+          <div class="feature-pill-card card-playback">
+            <span class="card-badge-pill">PLAYBACK</span>
+            <div class="card-title-text">Gapless albums</div>
+          </div>
+
+          <!-- Card 2: Sound -->
+          <div class="feature-pill-card card-sound">
+            <span class="card-badge-pill">SOUND</span>
+            <div class="card-title-text">10-band parametric EQ</div>
+          </div>
+
+          <!-- Card 3: Library -->
+          <div class="feature-pill-card card-library">
+            <span class="card-badge-pill">LIBRARY</span>
+            <div class="card-title-text">Offline crates</div>
+          </div>
+
+          <!-- Card 4: Stage -->
+          <div class="feature-pill-card card-stage">
+            <span class="card-badge-pill">STAGE</span>
+            <div class="card-title-text">Lyrics, synced live</div>
+          </div>
+
+          <!-- Card 5: Engine -->
+          <div class="feature-pill-card card-engine">
+            <span class="card-badge-pill">DAC</span>
+            <div class="card-title-text">Direct kernel bypass</div>
+          </div>
+
+          <!-- Card 6: Spatial -->
+          <div class="feature-pill-card card-spatial">
+            <span class="card-badge-pill">SPATIAL</span>
+            <div class="card-title-text">3D Binaural chamber</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Custom Horizontal Scrollbar with Arrow Ends -->
+      <div class="custom-scroll-bar-row">
+        <button class="scroll-arrow-btn" id="scrollArrowLeft" aria-label="Scroll Left">◀</button>
+        <div class="custom-track" id="customTrack">
+          <div class="custom-track-thumb" id="customTrackThumb"></div>
+        </div>
+        <button class="scroll-arrow-btn" id="scrollArrowRight" aria-label="Scroll Right">▶</button>
+      </div>
+
+      <!-- Centered Action -->
+      <div class="showcase-action-wrap">
+        <a href="#artists" class="btn-see-features">See every feature</a>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         4. DARK FOCAL STATEMENT + TELEMETRY
+         ========================================== -->
+    <section class="dark-focal-statement-section" id="engine-section">
+      <!-- Ambient Purple Fog & Glow behind star -->
+      <div class="focal-ambient-fog" id="focalAmbientFog"></div>
+
+      <div class="dark-focal-container">
+        <!-- Top-Left Headline -->
+        <h2 class="focal-headline-top">
+          Built for the<br>
+          loudest room.
+        </h2>
+
+        <!-- Central Luminous 4-Point Star Emblem with Scroll & Cursor Reaction -->
+        <div class="focal-emblem-wrap" id="focalEmblemWrap">
+          <div class="focal-star-glow" id="focalStarGlow"></div>
+          <div class="focal-center-star" id="focalCenterStar">✦</div>
+        </div>
+
+        <!-- Bottom-Right Headline -->
+        <div class="focal-headline-bottom">
+          Quiet in<br>
+          everything else.
+        </div>
+
+        <!-- Narrative + 3 Telemetry Metrics Row -->
+        <div class="focal-meta-grid">
+          <p class="focal-narrative-p">
+            Our audio engine <span class="highlight">skips the system mixer</span> and <span class="highlight">talks straight to your DAC</span>. That means <span class="highlight">bit-perfect output</span>, zero resampling, and battery use lower than the apps that stream at a quarter of the quality.
+          </p>
+
+          <div class="focal-telemetry-row">
+            <div class="telemetry-block">
+              <div class="telemetry-big-num">3ms</div>
+              <div class="telemetry-sub-label">tap to sound</div>
+            </div>
+            <div class="telemetry-block">
+              <div class="telemetry-big-num">192kHz</div>
+              <div class="telemetry-sub-label">max sample rate</div>
+            </div>
+            <div class="telemetry-block">
+              <div class="telemetry-big-num">-41%</div>
+              <div class="telemetry-sub-label">battery drain</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         5. ARTIST RELEASES ("Premiered on ALL MIGHT")
+         ========================================== -->
+    <section class="artist-releases-section" id="artists">
+      <span class="releases-tag">ARTIST RELEASES</span>
+      <h2 class="releases-main-title">Premiered on ALL MIGHT</h2>
+
+      <div class="releases-cards-grid">
+        <!-- Release Card #1 -->
+        <div class="release-card">
+          <div>
+            <div class="release-top-meta">
+              <span>#1</span>
+              <span>2026 • ROCK</span>
+            </div>
+            <div class="vinyl-preview-box vinyl-purple">
+              <div class="vinyl-disc-graphic">
+                <div class="vinyl-center-hole"></div>
+              </div>
+            </div>
+            <div class="release-title">Hollow Signal — Tour Edition</div>
+          </div>
+          <div class="release-bottom-action">
+            <span>Artist launch</span>
+            <a href="#playerDeck" class="release-listen-link load-video-track" data-title="Plus Ultra" data-artist="Hollow Signal">Listen →</a>
+          </div>
+        </div>
+
+        <!-- Release Card #2 -->
+        <div class="release-card">
+          <div>
+            <div class="release-top-meta">
+              <span>#2</span>
+              <span>2026 • JAZZ</span>
+            </div>
+            <div class="vinyl-preview-box vinyl-dark">
+              <div class="vinyl-disc-graphic">
+                <div class="vinyl-center-hole"></div>
+              </div>
+            </div>
+            <div class="release-title">Blue Room Sessions</div>
+          </div>
+          <div class="release-bottom-action">
+            <span>Hi-res premiere</span>
+            <a href="#playerDeck" class="release-listen-link load-video-track" data-title="Blue Room" data-artist="Blue Room Trio">Listen →</a>
+          </div>
+        </div>
+
+        <!-- Release Card #3 -->
+        <div class="release-card">
+          <div>
+            <div class="release-top-meta">
+              <span>#3</span>
+              <span>2025 • CLASSICAL</span>
+            </div>
+            <div class="vinyl-preview-box vinyl-violet">
+              <div class="vinyl-disc-graphic">
+                <div class="vinyl-center-hole"></div>
+              </div>
+            </div>
+            <div class="release-title">Osaka Phil: Mahler 5</div>
+          </div>
+          <div class="release-bottom-action">
+            <span>Spatial master</span>
+            <a href="#playerDeck" class="release-listen-link load-video-track" data-title="Horizon" data-artist="Solaris">Listen →</a>
+          </div>
+        </div>
+
+        <!-- Archive Card (#4) -->
+        <div class="release-archive-card">
+          <div>
+            <div class="archive-tag">ARCHIVE</div>
+            <div class="archive-big-number">120+</div>
+            <div class="archive-subtext">exclusive premieres since 2022</div>
+          </div>
+          <a href="#library" class="archive-browse-link">
+            <span>Browse all songs →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         6. SCATTERED ASSET CLOUD ("5,000 mixes. Zero filler.")
+         ========================================== -->
+    <section class="scattered-cloud-section" id="library">
+      <!-- Ambient Purple Light Field -->
+      <div class="cloud-ambient-light"></div>
+
+      <!-- Floating Parallax Mix Tiles -->
+      <div class="scattered-mix-tile mix-tile-1" data-speed="1.8">
+        <div class="mix-cover-box"></div>
+        <div class="mix-title-text">Late Night Drive</div>
+        <div class="mix-meta-row">20 tracks • Play</div>
+      </div>
+
+      <div class="scattered-mix-tile mix-tile-2" data-speed="-1.5">
+        <div class="mix-cover-box"></div>
+        <div class="mix-title-text">Lo-fi Focus</div>
+        <div class="mix-meta-row">34 tracks • Play</div>
+      </div>
+
+      <div class="scattered-mix-tile mix-tile-3" data-speed="2.2">
+        <div class="mix-cover-box mix-cover-purple"></div>
+        <div class="mix-title-text">Gym: Max Output</div>
+        <div class="mix-meta-row">27 tracks • Play</div>
+      </div>
+
+      <div class="scattered-mix-tile mix-tile-4" data-speed="-2.0">
+        <div class="mix-cover-box mix-cover-purple"></div>
+        <div class="mix-title-text">Vinyl Dips</div>
+        <div class="mix-meta-row">18 tracks • Play</div>
+      </div>
+
+      <div class="scattered-mix-tile mix-tile-5" data-speed="1.2">
+        <div class="mix-cover-box mix-cover-purple"></div>
+        <div class="mix-title-text">Anime Openings</div>
+        <div class="mix-meta-row">55 tracks • Play</div>
+      </div>
+
+      <!-- Center Copy -->
+      <div class="cloud-content-center">
+        <h2 class="cloud-headline-huge">
+          5,000 mixes.<br>
+          Zero filler.
+        </h2>
+        <p class="cloud-subcopy-p">
+          Smart crates built from your own library — sorted by tempo, mood and key, and ready to play offline.
+        </p>
+      </div>
+    </section>
+
+    <!-- ==========================================
+         7. GRADIENT CTA BANNER + SPINNING VINYL & FOOTER
+         ========================================== -->
+    <section class="cta-banner-wrapper" id="download">
+      <div class="cta-purple-banner">
+        <!-- Left: Copy & Actions -->
+        <div>
+          <h2 class="cta-banner-headline">
+            Give your<br>
+            music<br>
+            everything.
+          </h2>
+
+          <p class="cta-banner-sub">
+            Free on iPhone, Android, Mac and Windows. Bring your files, connect your streaming accounts, and hear what you've been missing.
+          </p>
+
+          <div class="cta-banner-action-wrap">
+            <a href="#" class="btn-cta-browser" id="browserPlayBtn">Play in your browser</a>
+            <span class="cta-reassurance">Free in the browser • No account needed</span>
+          </div>
+        </div>
+
+        <!-- Right: 3D Spinning Vinyl Record with ✦ Logo Center -->
+        <div class="cta-vinyl-stage">
+          <div class="large-vinyl-record" id="spinningVinyl">
+            <div class="vinyl-center-label">
+              <span class="vinyl-center-star">✦</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==========================================
+       SITE FOOTER (Exact match to video clean footer)
+       ========================================== -->
+  <footer class="site-footer-editorial">
+    <div class="footer-columns-row">
+      <!-- Col 1: Brand & Copyright -->
+      <div>
+        <div class="footer-brand-title">
+          <span style="color: #7C3AED; font-size: 1.2rem;">✦</span>
+          <span>ALL MIGHT</span>
+        </div>
+        <p class="footer-copy-text">© 2026 All Might<br>Audio</p>
+      </div>
+
+      <!-- Col 2: Product -->
+      <div>
+        <div class="footer-col-header">Product</div>
+        <ul class="footer-nav-list">
+          <li><a href="#player">Player</a></li>
+          <li><a href="#sound">Features</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 3: Sound -->
+      <div>
+        <div class="footer-col-header">Sound</div>
+        <ul class="footer-nav-list">
+          <li><a href="#engine-section">Audio engine</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 4: Music -->
+      <div>
+        <div class="footer-col-header">Music</div>
+        <ul class="footer-nav-list">
+          <li><a href="#artists">Artist releases</a></li>
+          <li><a href="#library">Mixes</a></li>
+        </ul>
+      </div>
+
+      <!-- Col 5: Start -->
+      <div>
+        <div class="footer-col-header">Start</div>
+        <ul class="footer-nav-list">
+          <li><a href="#download">Get started</a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
